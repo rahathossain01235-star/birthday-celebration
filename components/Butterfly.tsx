@@ -46,32 +46,32 @@ const DEFAULT_NOTES: NoteData[] = [
   {
     "id": "n1",
     "title": "01",
-    "text": "Every butterfly escapes... except me. I've been happily in love with you, Sweety, since day one. 🤍",
-    "accent": "#D98E7E"
+    "text": "Tumi amar jiboner shei manush, jar ekta hasi amar shob dukkho bhuliye dite pare, my sweetheart. 🥹💗",
+    "accent": "#ff0000"
   },
   {
     "id": "n2",
     "title": "02",
-    "text": "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Sweety. 🫶",
-    "accent": "#C9A15E"
+    "text": "Tomake protibar dekhar por mone hoy, ami abar notun kore tomar preme pore gelam. 🥺💜",
+    "accent": "#ef4e7e"
   },
   {
     "id": "n3",
     "title": "03",
-    "text": "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl. 😭❤️",
-    "accent": "#7E9C68"
+    "text": "Jodi abar notun kore jibon shuru korar sujog pai, taholeo protibar tomakei amar jiboner songi hisebe beche nebo. 🧡\n",
+    "accent": "#c337a5"
   },
   {
     "id": "n4",
     "title": "04",
-    "text": "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️",
-    "accent": "#B27A94"
+    "text": "\nTumi amar shanti, amar hashi, amar protita shundor muhurter karon. Tomake chara ami oshompurno. 💙",
+    "accent": "#e2b512"
   },
   {
     "id": "n5",
     "title": "05",
-    "text": "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Sweety. 🦋✨",
-    "accent": "#7C8FA6"
+    "text": "Amar shudhu ekta chawa, jiboner protita shokal tomar pashe jege uthte chai, ar protita rat tomar bhalobashay hariye jete chai. 💞",
+    "accent": "#fd2180"
   }
 ];
 
