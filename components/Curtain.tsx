@@ -90,7 +90,7 @@ interface Remaining {
   seconds: number;
 }
 
-const TARGET = new Date('2027-01-11T00:00:00+06:00').getTime();
+const TARGET = new Date('2027-01-12T00:00:00+06:00').getTime();
 
 async function getRemaining() {
   const res = await fetch('/api/time', { cache: 'no-store' });
@@ -113,15 +113,15 @@ async function getRemaining() {
   };
 }
 
-/** Default target: Jan 11 2026, 00:00 IST */
+/** Default target: Jan 12 2026, 00:00 IST */
 const DEFAULT_TARGET = new Date(Date.UTC(2026, 11, 11, 0, 0, 0) - (5 * 60 + 30) * 60 * 1000);
 
 type UnitKey = 'days' | 'hours' | 'minutes' | 'seconds';
 
 export default function ShowtimeCountdown({
-  tickerText = 'SAVE THE DATE · Jan 11 ·',
+  tickerText = 'SAVE THE DATE · Jan 12 ·',
   marqueeTitle = 'NOW SHOWING',
-  marqueeSub = "a Pipi production, live Jan 11",
+  marqueeSub = "a Pipi production, live Jan 12",
   doorsText = 'doors open at midnight, IST',
   songSrc,
   songVolume = 0.6,
